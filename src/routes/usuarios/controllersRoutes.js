@@ -29,6 +29,7 @@ const getByprimerNombre=async(name)=>{
 }
 
 const getByDetail = async(id)=>{
+    console.log(id)
     if(id===null)
         throw Error("usuario no existe")
     

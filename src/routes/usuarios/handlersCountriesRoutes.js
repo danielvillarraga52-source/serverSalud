@@ -61,9 +61,10 @@ const creatUsuarios=async(req,res)=>{
 
     try {
         const {primerNombre,segundoNombre,primerApellido,segundoApellido,fechaNacimiento,ciudad,rol,email,isActive,contraseña}=req.body;
+        console.log(req.body)
         
     const newUser =await registerUser(primerNombre,segundoNombre,primerApellido,segundoApellido,fechaNacimiento,ciudad,rol,email,isActive,contraseña);
-   
+        
     res.status(200).json(newUser,"creado exitosamente");
         
     } catch (error) {
